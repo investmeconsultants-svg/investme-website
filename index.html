@@ -3,138 +3,468 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>InvestMe Consultants | Investment planning and education, Sri Lanka</title>
-<meta name="description" content="InvestMe Consultants helps Sri Lankan savers compare fixed deposits, Treasury bills and unit trusts, with a live rates planner and investor education.">
+<title>InvestMe Consultants | Compare FD, T-bill and unit trust rates in Sri Lanka</title>
+<meta name="author" content="InvestMe Consultants">
+<meta name="copyright" content="&copy; 2026 InvestMe Consultants. All rights reserved.">
+<meta name="description" content="InvestMe Consultants helps Sri Lankan savers compare fixed deposits, Treasury bills and unit trusts, with a rates planner updated twice a day and investor education seminars.">
+<meta property="og:title" content="InvestMe Consultants">
+<meta property="og:description" content="Compare fixed deposits, Treasury bills and unit trusts in Sri Lanka, with rates updated twice a day.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://investmeconsultants.com/">
+<meta property="og:image" content="https://investmeconsultants.com/logo.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/newsreader-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"InvestMe Consultants","url":"https://investmeconsultants.com/","email":"info@investmeconsultants.com","telephone":"+447835840210","description":"Investment information and education for Sri Lankan savers."}
+</script>
 <style>
-:root{--red:#d62a1f;--teal:#0e8f86;--ink:#1c1c1c;--mute:#555;--line:#e6e6e6;--soft:#f4f8f8}
+@font-face{font-family:Newsreader;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/newsreader-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/newsreader-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:500;font-display:swap;src:url(fonts/newsreader-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/figtree-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  --night:#fbfcfd;
+  --night-2:#f1f4f8;
+  --night-3:#e8edf4;
+  --navy:#0f1c33;
+  --head:#0f1c33;
+  --gold:#a07f3f;
+  --gold-hi:#7b5f25;
+  --gold-line:rgba(160,127,63,.38);
+  --text:#1c2740;
+  --mute:#566177;
+  --hair:rgba(15,28,51,.11);
+  --serif:Newsreader,Georgia,"Times New Roman",serif;
+  --sans:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);line-height:1.6;font-size:17px}
-a{color:var(--teal)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--red);z-index:10}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px}
-header img{height:68px;display:block}
-nav a{margin-left:22px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
-nav a:hover{color:var(--teal)}
-.btn{display:inline-block;background:var(--teal);color:#fff!important;padding:13px 24px;border-radius:8px;text-decoration:none;font-weight:600;font-size:16px}
-.btn.alt{background:#fff;color:var(--teal)!important;border:2px solid var(--teal)}
-.hero{padding:70px 0 60px}
-.hero h1{font-size:46px;line-height:1.15;font-weight:800;max-width:760px}
-.hero p{font-size:20px;color:var(--mute);max-width:640px;margin-top:18px}
-.hero .cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
-section{padding:60px 0;border-top:1px solid var(--line)}
-section.soft{background:var(--soft)}
-h2{font-size:32px;font-weight:700;color:var(--teal);margin-bottom:10px}
-.lead{color:var(--mute);max-width:680px;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
-.item h3{font-size:19px;margin-bottom:6px}
-.item p{color:var(--mute);font-size:16px}
-.item{border-left:4px solid var(--red);padding-left:16px}
-ul.plain{list-style:none}
-ul.plain li{padding:6px 0 6px 0}
-ul.plain li::before{content:"";display:inline-block;width:9px;height:9px;background:var(--red);margin-right:12px;border-radius:50%}
-.two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
-.price{font-size:30px;font-weight:700;margin:16px 0 4px}
-.price span{color:var(--teal)}
-.steps li{margin:8px 0 8px 22px}
-.small{font-size:14px;color:var(--mute)}
-footer{background:var(--teal);color:#fff;padding:44px 0 30px}
+html{scroll-behavior:smooth;scroll-padding-top:88px;background:var(--night)}
+body{font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--text);background:var(--night);-webkit-font-smoothing:antialiased}
+img,svg,video{max-width:100%;display:block}
+a{color:var(--gold-hi);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:6px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 28px}
+
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-.012em;color:var(--head)}
+h1{font-size:clamp(42px,5.6vw,72px)}
+h2{font-size:clamp(32px,4vw,50px)}
+h3{font-size:24px;font-weight:600}
+.lead{font-size:19px;color:var(--mute);max-width:58ch}
+.small{font-size:14.5px;color:var(--mute)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;padding:15px 30px;border-radius:2px;font:600 15.5px/1 var(--sans);letter-spacing:.02em;text-decoration:none;border:1px solid var(--navy);transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:#1d3358;border-color:#1d3358}
+.btn.ghost{background:transparent;color:var(--navy);border-color:rgba(15,28,51,.35)}
+.btn.ghost:hover{border-color:var(--navy);background:var(--navy);color:#fff}
+.btn.sm{padding:11px 20px;font-size:14.5px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px}
+.logo{display:block}
+.logo img{height:52px;width:auto}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{color:var(--text);text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.01em}
+.nav a:hover{color:var(--gold-hi)}
+.nav a.btn{color:#fff}
+.m-menu{display:none;position:relative}
+.m-menu summary{list-style:none;cursor:pointer;font-weight:600;padding:10px 18px;border:1px solid rgba(15,28,51,.35);color:var(--navy);border-radius:2px;font-size:15px}
+.m-menu summary::-webkit-details-marker{display:none}
+.m-menu .panel{position:absolute;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--hair);padding:8px;min-width:220px;box-shadow:0 24px 50px rgba(15,28,51,.18)}
+.m-menu .panel a{display:block;padding:12px 14px;color:var(--text);text-decoration:none;font-weight:500}
+.m-menu .panel a:hover{background:var(--night-2);color:var(--navy)}
+
+/* hero */
+.hero{position:relative;padding:92px 0 84px;overflow:hidden;background:radial-gradient(900px 560px at 88% 30%,rgba(160,127,63,.10),transparent 70%),linear-gradient(180deg,#fff,var(--night-2))}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.hero h1{max-width:13ch}
+.hero .lead{margin-top:26px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.hero .note{margin-top:24px}
+.shot{position:relative}
+.shot .frame{border:1px solid var(--hair);background:#fff;box-shadow:0 40px 80px -30px rgba(15,28,51,.45),0 0 0 8px rgba(15,28,51,.03);overflow:hidden;border-radius:6px}
+.shot .frame .bar-ui{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#e9ebef;border-bottom:1px solid #d6dae1}
+.shot .frame .bar-ui i{width:10px;height:10px;border-radius:50%;background:#bcc2cc;display:block}
+.shot .frame .bar-ui span{margin-left:10px;font-size:12.5px;color:#4a5361}
+.shot img{width:100%;height:auto}
+.shot figcaption{margin-top:14px;font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:no-preference){
+  }
+
+/* credential strip */
+.strip{background:#fff;border-top:1px solid var(--gold-line);border-bottom:1px solid var(--hair)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.strip li{padding:30px 28px;border-left:1px solid var(--hair)}
+.strip li:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font:500 28px/1.15 var(--serif);color:var(--navy);margin-bottom:6px}
+.strip span{font-size:14.5px;color:var(--mute);line-height:1.5;display:block}
+
+section{padding:104px 0}
+.sec-head{max-width:640px;margin-bottom:52px}
+.sec-head p{margin-top:16px}
+
+/* how */
+.how{background:var(--night)}
+.how .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.steps{list-style:none;counter-reset:s;margin-top:40px;display:grid;gap:0;border-top:1px solid var(--gold-line)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--hair)}
+.steps li::before{content:counter(s);font:500 34px/1 var(--serif);color:var(--gold)}
+.steps b{display:block;font-size:19px;color:var(--head);font-weight:600}
+.steps span{color:var(--mute);font-size:16px}
+.phone{justify-self:center;width:100%;max-width:290px;background:#0b1220;border-radius:36px;padding:10px;box-shadow:0 36px 70px -26px rgba(15,28,51,.55)}
+.phone video{width:100%;height:auto;aspect-ratio:540/1078;border-radius:27px;background:#05080e}
+.vid-cap{max-width:290px;margin:18px auto 0;text-align:center}
+
+/* what you get */
+.get{background:var(--night-2);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--gold-line)}
+.grid6 div{padding:34px 32px 34px 0;border-bottom:1px solid var(--hair)}
+.grid6 div:not(:nth-child(3n+1)){padding-left:32px;border-left:1px solid var(--hair)}
+.grid6 b{display:block;font:600 21px/1.25 var(--serif);color:var(--head);margin-bottom:8px}
+.grid6 span{color:var(--mute);font-size:15.5px;line-height:1.6;display:block}
+
+/* services */
+.services{background:var(--night)}
+.rows{border-top:1px solid var(--gold-line)}
+.row{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;padding:36px 0;border-bottom:1px solid var(--hair)}
+.row p{color:var(--mute);max-width:56ch}
+
+/* pricing */
+.pricing{background:var(--navy);color:#e8ecf3}
+.pricing h2,.pricing h3{color:#fff}.pricing .lead,.pricing .small{color:#b7c1d3}.pricing .price-tag{color:#e3c98f}.pricing .price-tag small{color:#b7c1d3}
+.pricing .compare{border-color:rgba(255,255,255,.2)}.pricing .compare div+div{background:rgba(255,255,255,.06);border-left-color:rgba(255,255,255,.2)}.pricing .compare ul{color:#e8ecf3}.pricing .compare li::before{background:#e3c98f}.pricing .compare div:first-child li::before{background:#7f8ba0}
+.pricing .btn{background:var(--gold);border-color:var(--gold);color:#fff}.pricing .btn:hover{background:#b8934a;border-color:#b8934a}
+.price-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
+.price-tag{font:500 clamp(54px,7vw,88px)/1 var(--serif);margin:26px 0 6px;color:var(--gold-hi)}
+.price-tag small{font:500 19px var(--sans);color:var(--mute);margin-left:10px}
+.compare{display:grid;grid-template-columns:1fr 1fr;margin-top:38px;border:1px solid var(--gold-line)}
+.compare div{padding:26px}
+.compare div+div{background:rgba(201,169,107,.06);border-left:1px solid var(--gold-line)}
+.compare h3{font-size:21px;margin-bottom:14px}
+.compare ul{list-style:none;display:grid;gap:11px;font-size:15.5px;color:var(--text)}
+.compare li{padding-left:22px;position:relative}
+.compare li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.compare div:first-child li::before{background:#6e7888}
+.buy{background:#fff;color:var(--text);border:1px solid var(--gold-line);padding:38px}
+.pricing .buy h3{color:var(--navy)}.pricing .buy .small{color:var(--mute)}
+.buy h3{margin-bottom:6px}
+.buy ol{margin:20px 0 24px 20px;display:grid;gap:11px;color:var(--text)}
+.buy .small{margin-top:16px}
+
+/* about */
+.about{background:var(--night)}
+.about .wrap{display:grid;grid-template-columns:240px 1fr;gap:80px;align-items:start}
+.portrait{text-align:center;position:sticky;top:120px}
+.portrait img{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:50% 22%;margin:0 auto;border:3px solid #fff;box-shadow:0 0 0 1px var(--gold-line),0 22px 40px -22px rgba(15,28,51,.5);filter:saturate(.85) contrast(1.03)}
+.portrait figcaption{margin-top:22px}
+.portrait figcaption b{display:block;font:500 24px/1.2 var(--serif);color:var(--head)}
+.portrait figcaption span{display:block;color:var(--gold-hi);font-size:14.5px;margin-top:4px}
+.about-text{max-width:70ch}
+.about-text p{color:var(--mute);margin-top:20px;font-size:17.5px}
+.about-text h2{margin-bottom:10px}
+
+/* seminars */
+.seminars{background:var(--night-2);border-top:1px solid var(--gold-line);border-bottom:1px solid var(--hair);padding:88px 0}
+.seminars .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.seminars .cta{margin-top:0;justify-content:flex-end}
+
+/* faq */
+.faq{background:var(--night)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}
+.faq details{border-bottom:1px solid var(--hair);padding:24px 0}
+.faq details:first-of-type{border-top:1px solid var(--gold-line)}
+.faq summary{cursor:pointer;font:500 22px/1.35 var(--serif);color:var(--head);list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 28px/1 var(--sans);color:var(--gold);flex:none}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:12px;color:var(--mute);max-width:60ch}
+
+/* footer */
+footer{background:var(--navy);border-top:1px solid var(--gold-line);padding:68px 0 36px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h3{font-size:19px;margin-bottom:12px;color:#e3c98f}
+footer p{margin:6px 0;color:#b7c1d3}
 footer a{color:#fff}
-footer .row{display:flex;gap:36px;flex-wrap:wrap;justify-content:space-between}
-footer h3{font-size:20px;margin-bottom:8px}
-footer .legal{margin-top:28px;font-size:13px;opacity:.92;border-top:1px solid rgba(255,255,255,.35);padding-top:16px}
-@media(max-width:760px){
- nav{display:none}
- .hero{padding:44px 0 40px}.hero h1{font-size:33px}.hero p{font-size:18px}
- .two{grid-template-columns:1fr}
- h2{font-size:27px}
+footer .small{color:#93a0b6}
+footer .brand-line{font:italic 500 26px/1.3 var(--serif);color:#fff;max-width:16ch}
+footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--hair);font-size:13px;line-height:1.7;color:#93a0b6}
+
+@media (max-width:980px){
+  section{padding:76px 0}
+  .nav{display:none}.m-menu{display:block}
+  .hero{padding:56px 0 56px}
+  .hero .wrap,.how .wrap,.price-grid,.about .wrap,.faq .wrap,.seminars .wrap{grid-template-columns:1fr;gap:48px}
+  .hero h1{max-width:none}
+  .strip ul{grid-template-columns:1fr 1fr}
+  .strip li{padding:24px 18px;border-left:0;border-top:1px solid var(--hair)}
+  .strip li:nth-child(-n+2){border-top:0}
+  .strip li:nth-child(odd){padding-left:0}
+  .grid6{grid-template-columns:1fr 1fr}
+  .grid6 div,.grid6 div:not(:nth-child(3n+1)){padding:28px 20px 28px 0;border-left:0}
+  .grid6 div:nth-child(even){padding-left:24px;border-left:1px solid var(--hair)}
+  .row{grid-template-columns:1fr;gap:10px}
+  .seminars .cta{justify-content:flex-start}
+  footer .cols{grid-template-columns:1fr;gap:28px}
+  .portrait{position:static}
+  }
+@media (max-width:560px){
+  body{font-size:16.5px}
+  .wrap{padding:0 20px}
+  .logo img{height:42px}
+  header.top .wrap{min-height:72px}
+  .strip b{font-size:22px}
+  .grid6{grid-template-columns:1fr}
+  .grid6 div,.grid6 div:nth-child(even){padding:26px 0;border-left:0}
+  .compare{grid-template-columns:1fr}
+  .compare div+div{border-left:0;border-top:1px solid var(--gold-line)}
+  .buy{padding:28px 22px}
+  .cta .btn{width:100%}
 }
 </style>
 </head>
 <body>
-<header><div class="wrap">
- <a href="#top"><img src="logo.png" alt="InvestMe Consultants"></a>
- <nav><a href="#services">Services</a><a href="#planner">Planner</a><a href="#about">About</a><a href="#seminars">Seminars</a><a href="#contact">Contact</a></nav>
-</div></header>
+<a class="skip" href="#main">Skip to content</a>
 
-<main id="top">
-<div class="hero"><div class="wrap">
- <h1>Clear investment information for Sri Lankan savers</h1>
- <p>Compare fixed deposits, Treasury bills and unit trusts in one place, with live rates updated every hour.</p>
- <div class="cta">
-  <a class="btn" href="https://planner.investmeconsultants.com">Try the free planner</a>
-  <a class="btn alt" href="https://wa.me/447835840210">Message us on WhatsApp</a>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="InvestMe Consultants home"><img src="logo.png" alt="InvestMe Consultants" width="160" height="64"></a>
+  <nav class="nav" aria-label="Main">
+   <a href="#how">How it works</a>
+   <a href="#services">Services</a>
+   <a href="#pricing">Pricing</a>
+   <a href="#about">About</a>
+   <a href="#faq">Questions</a>
+   <a class="btn sm" href="https://planner.investmeconsultants.com">Open the planner</a>
+  </nav>
+  <details class="m-menu">
+   <summary>Menu</summary>
+   <div class="panel">
+    <a href="#how">How it works</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#about">About</a>
+    <a href="#faq">Questions</a>
+    <a href="https://planner.investmeconsultants.com"><b>Open the planner</b></a>
+   </div>
+  </details>
  </div>
-</div></div>
+</header>
 
-<section id="services"><div class="wrap">
- <h2>What we do</h2>
- <p class="lead">We help individuals and families understand their savings and investment options, and make their own decisions with better information.</p>
- <div class="grid">
-  <div class="item"><h3>Rates planner</h3><p>A web tool that shows current FD, Treasury bill and unit trust rates, and how an amount could be split between them.</p></div>
-  <div class="item"><h3>Investor education</h3><p>Seminars and talks that explain how deposits, Treasury bills and unit trusts work, and what to check before investing.</p></div>
-  <div class="item"><h3>Client support</h3><p>Questions about your own savings plan. Message us and we will tell you how we can help.</p></div>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+  <div>
+   <h1>Sri Lankan savings rates, side by side.</h1>
+   <p class="lead">Fixed deposits, Treasury bills and unit trusts from banks and finance companies, read from their own websites twice a day and planned around the risk you choose.</p>
+   <div class="cta">
+    <a class="btn" href="https://planner.investmeconsultants.com">Try the free planner</a>
+    <a class="btn ghost" href="https://wa.me/447835840210">Message us on WhatsApp</a>
+   </div>
+   <p class="small note">Information and education only. Not investment advice.</p>
+  </div>
+  <figure class="shot">
+   <div class="frame">
+    <div class="bar-ui"><i></i><i></i><i></i><span>planner.investmeconsultants.com</span></div>
+    <img src="img/planner.jpg" width="1400" height="700" alt="The InvestMe planner showing a 50/50 split between fixed deposits and Treasury bills for Rs. 10,000,000, with a table of banks">
+   </div>
+   <figcaption>The free preview, with saved snapshot rates. Passes show live rates.</figcaption>
+  </figure>
  </div>
-</div></section>
+</section>
 
-<section id="planner" class="soft"><div class="wrap two">
- <div>
-  <h2>The InvestMe planner</h2>
-  <p class="lead" style="margin-bottom:14px">Enter an amount, your risk profile and how long you can leave the money. The planner shows how it could be split between fixed deposits and Treasury bills, using today's rates.</p>
-  <ul class="plain">
-   <li>Live rates from official bank and company websites, updated every hour</li>
-   <li>Banks, finance companies, Treasury bills and unit trusts</li>
-   <li>Special longer deposits, from 13 to 30 months</li>
-   <li>Interest shown after FD withholding tax</li>
+<div class="strip">
+ <div class="wrap">
+  <ul>
+   <li><b>Five years</b><span>in buy-side treasury and investment work in Sri Lanka</span></li>
+   <li><b>MSc, Merit</b><span>Finance and Investment, University of Bristol, UK (Russell Group)</span></li>
+   <li><b>Front and back office</b><span>Arpico Insurance and Ceylinco Life</span></li>
+   <li><b>Think Big Scholar</b><span>University of Bristol</span></li>
   </ul>
-  <div class="cta" style="margin-top:26px"><a class="btn" href="https://planner.investmeconsultants.com">Open the planner</a></div>
  </div>
- <div>
-  <h3 style="font-size:22px">Live rates pass</h3>
-  <div class="price">2 months: <span>Rs. 3,990</span></div>
-  <p class="small" style="margin-bottom:14px">The free preview needs no pass.</p>
-  <ol class="steps">
-   <li>Message us on WhatsApp to ask for payment details.</li>
-   <li>Pay by bank transfer and send us the receipt.</li>
-   <li>Get your code within 2 minutes.</li>
-  </ol>
-  <p class="small" style="margin-top:14px">Each code works on one device and lasts 60 days from first use.</p>
-  <div class="cta" style="margin-top:18px"><a class="btn alt" href="https://wa.me/447835840210?text=Hi%2C%20I%20would%20like%20a%202-month%20planner%20pass">Buy a pass on WhatsApp</a></div>
+</div>
+
+<section class="how" id="how">
+ <div class="wrap">
+  <div>
+   <h2>From an amount to a plan in a minute.</h2>
+   <ol class="steps">
+    <li><div><b>Tell it three things</b><span>How much you have, how long you can leave it, and how much risk you are comfortable with.</span></div></li>
+    <li><div><b>See the split</b><span>How the money could be shared between fixed deposits and Treasury bills, spread across banks to stay under the insured limit, with interest worked out for you.</span></div></li>
+    <li><div><b>Check, then decide</b><span>Confirm the rate with the bank or company before you deposit. The decision is always yours.</span></div></li>
+   </ol>
+  </div>
+  <div>
+   <div class="phone">
+    <video controls playsinline preload="metadata" poster="img/video_poster.jpg" aria-label="Screen recording of the InvestMe planner on a phone">
+     <source src="video/planner-demo.mp4" type="video/mp4">
+     Your browser cannot play this video. Open the planner at planner.investmeconsultants.com instead.
+    </video>
+   </div>
+   <p class="small vid-cap">The planner on a phone. 70 seconds, no sound.</p>
+  </div>
  </div>
-</div></section>
+</section>
 
-<section id="about"><div class="wrap">
- <h2>About us</h2>
- <p class="lead">InvestMe Consultants is a financial consultancy for Sri Lankan savers, founded by Silva, who works from London.</p>
- <ul class="plain">
-  <li>Over five years in buy-side treasury and investment work in Sri Lanka</li>
-  <li>Senior Investment Analyst, Treasury Front Office, Arpico Insurance PLC</li>
-  <li>Investment Analyst, Treasury Operations, Ceylinco Life Insurance Ltd</li>
-  <li>MSc Finance and Investment (Merit), University of Bristol</li>
-  <li>BBM International Business (First Class Honours), University of Pune</li>
- </ul>
-</div></section>
+<section class="get" id="benefits">
+ <div class="wrap">
+  <div class="sec-head">
+   <h2>One screen instead of a dozen websites.</h2>
+  </div>
+  <div class="grid6">
+   <div><b>Banks and finance companies together</b><span>Compare them side by side without visiting each website.</span></div>
+   <div><b>Interest, tax and net interest</b><span>Enter an amount and a period and see the interest, the tax taken off and what you keep, for each institution.</span></div>
+   <div><b>Your choice of risk</b><span>Choose low, medium or high risk, or fixed deposits, unit trusts or Treasury bills only.</span></div>
+   <div><b>Credit ratings shown</b><span>Finance companies appear with their ratings, so you can judge the risk.</span></div>
+   <div><b>Treasury bills and unit trusts</b><span>Auction yields and returns from the dealers' own websites.</span></div>
+   <div><b>Any period from 1 to 60 months</b><span>Plus special fixed deposit products, with their rates.</span></div>
+  </div>
+ </div>
+</section>
 
-<section id="seminars" class="soft"><div class="wrap">
- <h2>Seminars</h2>
- <p class="lead">Educational sessions on saving and investing in Sri Lanka, for groups, communities and workplaces. Message us to ask about the next session or to arrange one for your group.</p>
- <a class="btn" href="https://wa.me/447835840210?text=Hi%2C%20I%20would%20like%20to%20ask%20about%20a%20seminar">Ask about a seminar</a>
-</div></section>
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="sec-head">
+   <h2>What we do</h2>
+   <p class="lead">We help individuals and families understand their savings and investment options, so they can make their own decisions with better information.</p>
+  </div>
+  <div class="rows">
+   <div class="row"><h3>The InvestMe Fixed Income Planner</h3><p>A web tool that shows current fixed deposit, Treasury bill and unit trust rates, and how an amount could be split between them for your period and risk level.</p></div>
+   <div class="row"><h3>Investor education</h3><p>Seminars and talks that explain how deposits, Treasury bills and unit trusts work, and what to check before you invest.</p></div>
+   <div class="row"><h3>Market updates</h3><p>We share regular updates on Sri Lankan savings and investment markets on our Facebook page, InvestMe Consultants. <a href="https://www.facebook.com/search/top?q=InvestMe%20Consultants" rel="noopener">Follow us on Facebook</a>.</p></div>
+   <div class="row"><h3>Client support</h3><p>Questions about your own savings plan? Message us and we will tell you how we can help.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="pricing" id="pricing">
+ <div class="wrap">
+  <div class="price-grid">
+   <div>
+    <h2>The live rates pass</h2>
+    <p class="lead" style="margin-top:16px">The planner is free to preview. Subscribe to get a two-month live rates pass that unlocks every institution and keeps the rates live.</p>
+    <div class="price-tag">Rs. 3,990<small>for 2 months</small></div>
+    <p class="small">One code, one device.</p>
+    <div class="compare">
+     <div>
+      <h3>Free preview</h3>
+      <ul>
+       <li>Top 3 banks</li>
+       <li>Saved snapshot rates</li>
+       <li>Split between FDs and T-bills</li>
+      </ul>
+     </div>
+     <div>
+      <h3>With a pass</h3>
+      <ul>
+       <li>Live rates for all banks and finance companies</li>
+       <li>Live unit trust returns</li>
+       <li>Rates updated twice a day, with the time shown</li>
+       <li>Latest Treasury bill auction yields</li>
+      </ul>
+     </div>
+    </div>
+   </div>
+   <div class="buy">
+    <h3>Subscribe for two months of live rates</h3>
+    <p class="small">Subscribe to get a live rates pass that lasts two months.</p>
+    <ol>
+     <li>Press Subscribe and pay by card.</li>
+     <li>Receive your pass code.</li>
+     <li>Paste your code into the planner.</li>
+    </ol>
+    <a class="btn" href="https://planner.investmeconsultants.com">Subscribe</a>
+    <p class="small">The subscription renews every two months. Each code works on one device. For more details, message us on WhatsApp at <a href="https://wa.me/447835840210">+44 7835 840210</a>.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap">
+  <figure class="portrait">
+   <img src="img/videsh-silva.jpg" width="400" height="400" alt="Portrait of Videsh Silva, founder of InvestMe Consultants">
+   <figcaption><b>Videsh Silva</b><span>Founder, InvestMe Consultants</span></figcaption>
+  </figure>
+  <div class="about-text">
+   <h2>Treasury experience, explained in plain language.</h2>
+   <p>Videsh Silva has five years of treasury and investment experience in Sri Lanka, at Arpico Insurance and Ceylinco Life. He holds an MSc in Finance and Investment (Merit) from the University of Bristol and a Diploma in Treasury and Risk Management from the Institute of Bankers of Sri Lanka.</p>
+  </div>
+ </div>
+</section>
+
+<section class="seminars" id="seminars">
+ <div class="wrap">
+  <div>
+   <h2>Seminars for groups and communities.</h2>
+   <p class="lead" style="margin-top:16px">Educational sessions on saving and investing in Sri Lanka, for community groups, families and workplaces. Message us to ask about the next session or to arrange one for your group.</p>
+  </div>
+  <div class="cta">
+   <a class="btn" href="https://wa.me/447835840210?text=Hi%2C%20I%20would%20like%20to%20ask%20about%20a%20seminar">Ask about a seminar</a>
+  </div>
+ </div>
+</section>
+
+<section class="faq" id="faq">
+ <div class="wrap">
+  <div>
+   <h2>Common questions</h2>
+   <p class="lead" style="margin-top:16px">Not here? Message us and we will answer.</p>
+  </div>
+  <div>
+   <details>
+    <summary>Is this investment advice?</summary>
+    <p>No. InvestMe Consultants provides information and education only. Nothing on this site or in the planner is a recommendation to buy or sell anything. Check rates and terms with the bank or company, and speak to a licensed adviser if you need advice.</p>
+   </details>
+   <details>
+    <summary>Where do the rates come from?</summary>
+    <p>They are read from bank and company websites twice a day, and the planner shows when they were last updated. Where a rate cannot be read, a saved snapshot is shown and labelled as one. Rates can change and may differ from those offered to you, so always confirm before you deposit.</p>
+   </details>
+   <details>
+    <summary>Can I try the planner before paying?</summary>
+    <p>Yes. The free preview shows the top three banks with saved snapshot rates, and the split between fixed deposits and Treasury bills. A pass adds every institution and live rates.</p>
+   </details>
+   <details>
+    <summary>How does the pass work?</summary>
+    <p>Subscribe by card to get a live rates pass for two months. Paste your pass code into the planner and it unlocks every institution and the live rates. Each code works on one device, and the subscription renews every two months. For more details, message us on WhatsApp.</p>
+   </details>
+  </div>
+ </div>
+</section>
+
 </main>
 
-<footer id="contact"><div class="wrap">
- <div class="row">
-  <div><h3>Contact</h3>
-   <p><a href="https://wa.me/447835840210">WhatsApp +44 7835 840210</a></p>
-   <p><a href="mailto:info@investmeconsultants.com">info@investmeconsultants.com</a></p></div>
-  <div><h3>Planner</h3>
-   <p><a href="https://planner.investmeconsultants.com">planner.investmeconsultants.com</a></p></div>
+<footer id="contact">
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <p class="brand-line">A relationship for invest.</p>
+    <p class="small">Savings information for Sri Lanka.</p>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <p><a href="https://wa.me/447835840210">WhatsApp +44 7835 840210</a></p>
+    <p><a href="mailto:info@investmeconsultants.com">info@investmeconsultants.com</a></p>
+    <p>Facebook: <a href="https://www.facebook.com/search/top?q=InvestMe%20Consultants" rel="noopener">InvestMe Consultants</a></p>
+   </div>
+   <div>
+    <h3>The Fixed Income Planner</h3>
+    <p><a href="https://planner.investmeconsultants.com">planner.investmeconsultants.com</a></p>
+    <p class="small">Market updates on our Facebook page.</p>
+   </div>
+  </div>
+  <p class="legal">&copy; 2026 InvestMe Consultants. All rights reserved. The site, the planner and its content may not be copied, scraped or resold. Pass codes are for one person and may not be shared. InvestMe Consultants provides information and education only. Nothing on this site is investment advice or a recommendation to buy or sell. Rates change and may differ from those offered by the bank or company, so check with them before you invest. Investments can lose value.</p>
  </div>
- <p class="legal">InvestMe Consultants provides information and education only. Nothing on this site is investment advice or a recommendation to buy or sell. Rates change and may differ from those offered by the bank or company, so check with them before you invest. Investments can lose value.</p>
-</div></footer>
+</footer>
+
 </body>
 </html>
