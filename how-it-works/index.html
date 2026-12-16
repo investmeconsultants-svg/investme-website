@@ -230,7 +230,7 @@ footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--hair);
   .buy{padding:28px 22px}
   .cta .btn{width:100%}
 }
-.nav a[aria-current=page]{color:var(--gold-hi);box-shadow:0 2px 0 var(--gold);padding-bottom:4px}.m-menu .panel a[aria-current=page]{background:var(--night-2);color:var(--navy)}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border-top:1px solid var(--gold-line);border-bottom:1px solid var(--hair)}.ways div{padding:22px 22px 22px 0}.ways div+div{padding-left:22px;border-left:1px solid var(--hair)}.ways b{display:block;font-size:18px;color:var(--head);font-weight:600;margin-bottom:6px}.ways span{color:var(--mute);font-size:15.5px;line-height:1.6;display:block}@media (max-width:560px){.ways{grid-template-columns:1fr}.ways div,.ways div+div{padding:20px 0;border-left:0}.ways div+div{border-top:1px solid var(--hair)}}.cta-band{background:var(--night-2);border-top:1px solid var(--gold-line);padding:72px 0}.cta-band .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}.cta-band h2{font-size:clamp(28px,3.4vw,40px)}.cta-band .lead{margin-top:14px}.cta-band .cta{margin-top:0;justify-content:flex-end}.cta-band .small{margin-top:12px}@media (max-width:980px){.cta-band{padding:56px 0}.cta-band .wrap{grid-template-columns:1fr;gap:28px}.cta-band .cta{justify-content:flex-start}}.nav a[aria-current=page]{color:var(--gold-hi);box-shadow:0 2px 0 var(--gold);padding-bottom:4px}.m-menu .panel a[aria-current=page]{background:var(--night-2);color:var(--navy)}
 </style>
 </head>
 <body>
@@ -267,8 +267,13 @@ footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--hair);
  <div class="wrap">
   <div>
    <h2>From an amount to a plan in a minute.</h2>
+   <p class="lead" style="margin-top:16px">The planner takes live market rates and, considering your risk level, your need for liquidity and the tenure you want, builds the best plan it can find to aim for a higher return.</p>
+   <div class="ways">
+    <div><b>I know my amount</b><span>Enter how much you will invest and for how long. The planner shows the best return it can find and the interest you could earn.</span></div>
+    <div><b>I know what I want to earn</b><span>Enter the earning you want over a number of months. The planner works out how much you would need to invest.</span></div>
+   </div>
    <ol class="steps">
-    <li><div><b>Tell it three things</b><span>How much you have, how long you can leave it, and how much risk you are comfortable with.</span></div></li>
+    <li><div><b>Tell it what you need</b><span>How much you have, how long you can leave it (tenure), how much risk you are comfortable with, and whether you may need some of it early (liquidity).</span></div></li>
     <li><div><b>See the split</b><span>How the money could be shared between fixed deposits and Treasury bills, spread across banks to stay under the insured limit, with interest worked out for you.</span></div></li>
     <li><div><b>Check, then decide</b><span>Confirm the rate with the bank or company before you deposit. The decision is always yours.</span></div></li>
    </ol>
@@ -281,6 +286,20 @@ footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--hair);
     </video>
    </div>
    <p class="small vid-cap">Watch the planner in action on a phone, with a live rates pass.</p>
+  </div>
+ </div>
+</section>
+
+<section class="cta-band" id="subscribe">
+ <div class="wrap">
+  <div>
+   <h2>Let’s take the best opportunity in the market.</h2>
+   <p class="lead">The planner compares current rates for your amount, period and risk level, and shows how your money could be spread to aim for the highest return.</p>
+   <p class="small">Rs. 3,990 for 3 months, launch offer. Information only, not investment advice.</p>
+  </div>
+  <div class="cta">
+   <a class="btn" href="https://buy.stripe.com/7sY3co6zgfvRcm6bzy2Fa02">Subscribe</a>
+   <a class="btn ghost" href="/pricing/">See what is included</a>
   </div>
  </div>
 </section>
